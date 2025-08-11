@@ -1,16 +1,35 @@
 ## Hi there 👋
+# 👋 Hi, I’m Lissy Asha
 
-<!--
-**LissyASha/lissyasha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**💻 QA Automation Engineer | Selenium & Java | GitLab CI/CD | Aspiring DevOps Engineer**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I’m a passionate QA Automation Engineer with:
+- ✅ Strong expertise in **Selenium WebDriver** and **Java**
+- ✅ Experience building **BDD Cucumber** automation frameworks
+- ✅ CI/CD integration with **GitLab**
+- 🌱 Currently learning **Docker**, **Linux**, and DevOps tools
+
+I believe in delivering high-quality, maintainable test automation that speeds up release cycles and improves software quality. I enjoy learning new tools and technologies that bridge the gap between QA and DevOps!
+
+---
+
+## 🛠 Tech Stack
+**Languages & Frameworks**
+- Java | Selenium WebDriver | Cucumber BDD | TestNG | JUnit
+ 
+**DevOps & Tools**
+- GitLab CI/CD | Docker | Linux | Maven | REST Assured
+
+**Others**
+- Postman | Jira | Agile/Scrum | API Testing
+
+## 📫 Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/<your-linkedin-id>/)
+- [Docker Hub](https://hub.docker.com/u/<your-dockerhub-id>)
+- Email: lissy.asha@gmail.com
+
+
+
